@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booking Confirmed | Glow360</title>
+
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/booking-confirmation.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<!-- =====================================================
+         NAVBAR
+         ===================================================== -->
+    <!-- TOP BEAUTY TIPS PANEL -->
+
+    <div class="beauty-tips-bar">
+
+        <span class="tips-label">
+            ✨ GLOW360 BEAUTY TIPS
+        </span>
+
+        <div class="tips-slider">
+
+            <span class="tip active">
+                🌸 Drink enough water for naturally glowing skin.
+            </span>
+
+            <span class="tip">
+                💆 Give your hair a nourishing spa treatment.
+            </span>
+
+            <span class="tip">
+                💅 Keep your nails clean and beautifully groomed.
+            </span>
+
+            <span class="tip">
+                ✨ Never skip your daily skincare routine.
+            </span>
+
+            <span class="tip">
+                💖 Choose skincare products for your skin type.
+            </span>
+
+            <span class="tip">
+                🌷 Protect your skin from harmful sun exposure.
+            </span>
+
+            <span class="tip">
+                👑 Take time for yourself. You deserve self-care!
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- MAIN NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="navbar-container">
+
+
+            <!-- LOGO -->
+
+            <a href="index.html" class="navbar-logo">
+
+                <div class="navbar-logo-icon">
+                    <img src="images/glow360-logo.jpeg" alt="Glow360 Logo">
+                </div>
+
+                <div class="navbar-logo-text">
+
+                    <strong>Glow360</strong>
+
+                    <span>Beauty Parlour</span>
+
+                </div>
+
+            </a>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="nav-menu" id="navMenu">
+
+                <a href="index.html" class="nav-link active">
+                    Home
+                </a>
+
+                <!-- SERVICES DROPDOWN -->
+
+                <div class="nav-dropdown">
+
+                    <a href="services.html" class="nav-link">
+                        Services
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+
+                    <div class="dropdown-menu">
+
+                        <a href="skin-care.html">
+                            <i class="fa-solid fa-face-smile"></i>
+                            Skin Care
+                        </a>
+
+                        <a href="hair-care.html">
+                            <i class="fa-solid fa-scissors"></i>
+                            Hair Care
+                        </a>
+
+                        <a href="nails.html">
+                            <i class="fa-solid fa-hand-sparkles"></i>
+                            Nails
+                        </a>
+
+                        <a href="makeup.html">
+                            <i class="fa-solid fa-paintbrush"></i>
+                            Makeup
+                        </a>
+
+                        <a href="packages.html">
+                            <i class="fa-solid fa-gift"></i>
+                            Packages
+                        </a>
+
+                        <a href="bridal.html">
+                            <i class="fa-solid fa-crown"></i>
+                            Bridal
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <a href="about.html" class="nav-link">
+                    About
+                </a>
+
+                <a href="gallery.html" class="nav-link">
+                    Gallery
+                </a>
+
+                <a href="contact.html" class="nav-link">
+                    Contact
+                </a>
+
+                 <a href="beauticians.html" class="nav-link">
+                    Beauticians
+                </a>
+
+            </nav>
+
+
+            <!-- NAV ACTIONS -->
+
+            <div class="nav-actions">
+
+                <a href="wishlist.html" class="nav-icon-btn" aria-label="Wishlist">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                </a>
+
+
+                <a href="cart.html" class="nav-icon-btn" aria-label="Shopping Cart">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                    <span class="cart-count">0</span>
+
+                </a>
+
+
+                <a href="login.html" class="nav-login">
+                    Login
+                </a>
+
+
+                <!-- THREE LINE MENU -->
+
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open more pages"
+                    aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- MORE PAGES MENU -->
+
+        <div class="more-menu" id="moreMenu">
+
+            <div class="more-menu-heading">
+                <span>Explore Glow360</span>
+                <i class="fa-solid fa-sparkles"></i>
+            </div>
+
+            <a href="beauticians.html">
+                <i class="fa-solid fa-user-group"></i>
+                Beauticians
+            </a>
+
+            <a href="bridal.html">
+                <i class="fa-solid fa-crown"></i>
+                Bridal Makeup
+            </a>
+
+            <a href="hair-care.html">
+                <i class="fa-solid fa-scissors"></i>
+                Hair Care
+            </a>
+
+            <a href="skin-care.html">
+                <i class="fa-solid fa-face-smile"></i>
+                Skin Care
+            </a>
+
+            <a href="makeup.html">
+                <i class="fa-solid fa-paintbrush"></i>
+                Makeup
+            </a>
+
+            <a href="nails.html">
+                <i class="fa-solid fa-hand-sparkles"></i>
+                Nail Art
+            </a>
+
+            <a href="packages.html">
+                <i class="fa-solid fa-gift"></i>
+                Packages
+            </a>
+
+            <a href="products.html">
+                <i class="fa-solid fa-bag-shopping"></i>
+                Products
+            </a>
+
+            <a href="offers.html">
+                <i class="fa-solid fa-tags"></i>
+                Offers
+            </a>
+
+            <a href="membership.html">
+                <i class="fa-solid fa-star"></i>
+                Membership
+            </a>
+
+            <a href="my-appointments.html">
+                <i class="fa-solid fa-calendar-check"></i>
+                My Appointments
+            </a>
+
+            <a href="my-orders.html">
+                <i class="fa-solid fa-box"></i>
+                My Orders
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                My Profile
+            </a>
+
+            <a href="beauty-quiz.html">
+                <i class="fa-solid fa-clipboard-question"></i>
+                Beauty Quiz
+            </a>
+
+            <a href="gift-cards.html">
+                <i class="fa-solid fa-gift"></i>
+                Gift Cards
+            </a>
+
+            <a href="reviews.html">
+                <i class="fa-solid fa-star-half-stroke"></i>
+                Reviews
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- BOTTOM BEAUTY PANEL -->
+
+    <div class="navbar-bottom-panel">
+
+        <p>
+            🌸 Welcome to Glow360 –
+            <strong>Enhance Your Beauty, Celebrate Yourself!</strong>
+            ✨
+        </p>
+
+    </div>
+
+<div class="menu-overlay"></div>
+
+
+<!-- ================= CONFIRMATION ================= -->
+
+<main class="confirmation-page">
+
+    <section class="confirmation-section">
+
+        <div class="confirmation-container">
+
+            <!-- SUCCESS ICON -->
+
+            <div class="success-icon">
+
+                <div class="success-circle">
+
+                    <i class="fa-solid fa-check"></i>
+
+                </div>
+
+            </div>
+
+
+            <!-- TITLE -->
+
+            <span class="confirmation-badge">
+                <i class="fa-solid fa-sparkles"></i>
+                Appointment Confirmed
+            </span>
+
+            <h1>
+                Your Beauty Appointment
+                <span>is Booked!</span>
+            </h1>
+
+            <p class="confirmation-message">
+                Thank you for choosing Glow360.
+                Your appointment has been successfully scheduled.
+            </p>
+
+
+            <!-- BOOKING ID -->
+
+            <div class="booking-id-box">
+
+                <span>
+                    Booking ID
+                </span>
+
+                <strong id="bookingId">
+                    GLW000000
+                </strong>
+
+                <button
+                    type="button"
+                    id="copyBookingId"
+                    aria-label="Copy booking ID"
+                >
+                    <i class="fa-regular fa-copy"></i>
+                </button>
+
+            </div>
+
+
+            <!-- DETAILS CARD -->
+
+            <div class="confirmation-card">
+
+                <div class="card-heading">
+
+                    <div>
+
+                        <span>
+                            <i class="fa-solid fa-receipt"></i>
+                            Appointment Details
+                        </span>
+
+                        <h2>
+                            Your Glow360 Visit
+                        </h2>
+
+                    </div>
+
+                    <div class="confirmed-status">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Confirmed
+                    </div>
+
+                </div>
+
+
+                <div class="details-grid">
+
+                    <!-- SERVICE -->
+
+                    <div class="detail-item">
+
+                        <div class="detail-icon">
+                            <i class="fa-solid fa-spa"></i>
+                        </div>
+
+                        <div>
+                            <small>Service</small>
+                            <strong id="confirmationService">
+                                —
+                            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <!-- BEAUTICIAN -->
+
+                    <div class="detail-item">
+
+                        <div class="detail-icon">
+                            <i class="fa-solid fa-user-check"></i>
+                        </div>
+
+                        <div>
+                            <small>Beautician</small>
+                            <strong id="confirmationBeautician">
+                                Any available
+                            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <!-- DATE -->
+
+                    <div class="detail-item">
+
+                        <div class="detail-icon">
+                            <i class="fa-regular fa-calendar"></i>
+                        </div>
+
+                        <div>
+                            <small>Date</small>
+                            <strong id="confirmationDate">
+                                —
+                            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <!-- TIME -->
+
+                    <div class="detail-item">
+
+                        <div class="detail-icon">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+
+                        <div>
+                            <small>Time</small>
+                            <strong id="confirmationTime">
+                                —
+                            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <!-- CUSTOMER -->
+
+                    <div class="detail-item">
+
+                        <div class="detail-icon">
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+
+                        <div>
+                            <small>Customer</small>
+                            <strong id="confirmationCustomer">
+                                —
+                            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHONE -->
+
+                    <div class="detail-item">
+
+                        <div class="detail-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+
+                        <div>
+                            <small>Phone</small>
+                            <strong id="confirmationPhone">
+                                —
+                            </strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRICE -->
+
+                <div class="confirmation-price">
+
+                    <span>
+                        Total Amount
+                    </span>
+
+                    <strong id="confirmationPrice">
+                        ₹0
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- NEXT STEPS -->
+
+            <div class="next-steps">
+
+                <h3>
+                    <i class="fa-solid fa-sparkles"></i>
+                    What's Next?
+                </h3>
+
+                <div class="steps-grid">
+
+                    <div class="step-item">
+
+                        <div class="step-number">
+                            1
+                        </div>
+
+                        <div>
+                            <strong>
+                                Save Your Booking ID
+                            </strong>
+
+                            <p>
+                                Keep your booking ID for future reference.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="step-item">
+
+                        <div class="step-number">
+                            2
+                        </div>
+
+                        <div>
+                            <strong>
+                                Visit Glow360
+                            </strong>
+
+                            <p>
+                                Arrive a few minutes before your appointment.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="step-item">
+
+                        <div class="step-number">
+                            3
+                        </div>
+
+                        <div>
+                            <strong>
+                                Enjoy Your Glow
+                            </strong>
+
+                            <p>
+                                Relax and enjoy your personalized beauty experience.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ACTIONS -->
+
+            <div class="confirmation-actions">
+
+                <a
+                    href="my-appointments.html"
+                    class="primary-action"
+                >
+                    <i class="fa-regular fa-calendar-check"></i>
+                    My Appointments
+                </a>
+
+                <a
+                    href="booking.html"
+                    class="secondary-action"
+                >
+                    <i class="fa-solid fa-plus"></i>
+                    Book Another
+                </a>
+
+                <a
+                    href="index.html"
+                    class="text-action"
+                >
+                    <i class="fa-solid fa-house"></i>
+                    Back to Home
+                </a>
+
+            </div>
+
+
+            <!-- HELP -->
+
+            <div class="confirmation-help">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <div>
+
+                    <strong>
+                        Need help with your appointment?
+                    </strong>
+
+                    <p>
+                        Our Glow360 team is happy to assist you.
+                    </p>
+
+                    <a href="contact.html">
+                        Contact Glow360
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<!-- =====================================================
+         FOOTER
+         ===================================================== -->
+
+    <footer class="site-footer">
+
+
+        <div class="footer-main">
+
+            <div class="container">
+
+                <div class="footer-grid">
+
+
+                    <!-- BRAND -->
+
+                    <div class="footer-brand">
+
+                        <a href="index.html" class="footer-logo">
+
+                             <div class="navbar-logo-icon">
+                    <img src="images/glow360-logo.jpeg" alt="Glow360 Logo">
+                </div>
+
+                            <div class="footer-logo-text">
+
+                                <strong>Glow360</strong>
+
+                                <span>
+                                    Smart Salon
+                                </span>
+
+                            </div>
+
+                        </a>
+
+
+                        <p class="footer-description">
+
+                            Your all-in-one beauty destination
+                            for personalized recommendations,
+                            expert services, bridal experiences,
+                            premium products and rewards.
+
+                        </p>
+
+
+                        <div class="footer-social">
+
+                            <a href="#" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+
+                            <a href="#" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+
+                            <a href="#" aria-label="Pinterest">
+                                <i class="fa-brands fa-pinterest-p"></i>
+                            </a>
+
+                            <a href="#" aria-label="YouTube">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- QUICK LINKS -->
+
+                    <div class="footer-column">
+
+                        <h3>Quick Links</h3>
+
+                        <div class="footer-links">
+
+                            <a href="index.html">
+                                Home
+                            </a>
+
+                            <a href="about.html">
+                                About Us
+                            </a>
+
+                            <a href="services.html">
+                                Services
+                            </a>
+
+                            <a href="beauticians.html">
+                                Beauticians
+                            </a>
+
+                            <a href="gallery.html">
+                                Gallery
+                            </a>
+
+                            <a href="contact.html">
+                                Contact
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SERVICES -->
+
+                    <div class="footer-column">
+
+                        <h3>Services</h3>
+
+                        <div class="footer-links">
+
+                            <a href="skin-care.html">
+                                Skin Care
+                            </a>
+
+                            <a href="hair-care.html">
+                                Hair Care
+                            </a>
+
+                            <a href="nails.html">
+                                Nails
+                            </a>
+
+                            <a href="makeup.html">
+                                Makeup
+                            </a>
+
+                            <a href="bridal.html">
+                                Bridal
+                            </a>
+
+                            <a href="packages.html">
+                                Packages
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CONTACT -->
+
+                    <div class="footer-column">
+
+                        <h3>Contact</h3>
+
+                        <div class="footer-contact">
+
+
+                            <div class="footer-contact-item">
+
+                                <div class="footer-contact-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+
+                                <div class="footer-contact-text">
+
+                                    <span>Address</span>
+
+                                    <span>
+                                        Glow360 Beauty Studio
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="footer-contact-item">
+
+                                <div class="footer-contact-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+
+                                <div class="footer-contact-text">
+
+                                    <span>Phone</span>
+
+                                    <a href="tel:+910000000000">
+                                        +91 8208380073
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="footer-contact-item">
+
+                                <div class="footer-contact-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+
+                                <div class="footer-contact-text">
+
+                                    <span>Email</span>
+
+                                    <a href="mailto:hello@glow360.com">
+                                        glow360@gmail.com
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="footer-newsletter">
+
+                            <h4>
+                                Get Beauty Updates
+                            </h4>
+
+                            <p>
+                                Offers, tips and Glow360 news.
+                            </p>
+
+
+                            <form class="newsletter-form">
+
+                                <input type="email" class="newsletter-input" placeholder="Your email"
+                                    aria-label="Your email" required>
+
+                                <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <div class="container">
+
+                <div class="footer-bottom-content">
+
+                    <p class="footer-copyright">
+
+                        © 2026
+                        <span>Glow360</span>.
+                        All Rights Reserved.
+
+                    </p>
+
+
+                    <div class="footer-bottom-links">
+
+                        <a href="#">
+                            Privacy Policy
+                        </a>
+
+                        <a href="#">
+                            Terms & Conditions
+                        </a>
+
+                        <div class="payment-methods">
+
+                            <span class="payment-method">
+                                UPI
+                            </span>
+
+                            <span class="payment-method">
+                                VISA
+                            </span>
+
+                            <span class="payment-method">
+                                CARD
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+<!-- SCROLL TOP -->
+
+<button
+    class="scroll-top"
+    type="button"
+    aria-label="Scroll to top"
+>
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+
+<!-- JS -->
+
+<script src="js/main.js"></script>
+<script src="js/booking-confirmation.js"></script>
+
+</body>
+</html>
