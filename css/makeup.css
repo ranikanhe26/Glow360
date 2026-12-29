@@ -1,0 +1,704 @@
+/* =================================
+   GLOW360 MAKEUP PAGE
+================================= */
+
+:root {
+    --makeup-primary: #bd7188;
+    --makeup-dark: #382630;
+    --makeup-light: #fff5f7;
+    --makeup-text: #777;
+    --makeup-white: #fff;
+}
+
+/* HERO */
+
+.makeup-hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background:
+        linear-gradient(90deg, rgba(35, 19, 27, .82), rgba(35, 19, 27, .12)),
+        url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1800&q=90");
+    background-size: cover;
+    background-position: center;
+}
+
+.makeup-hero-content {
+    max-width: 620px;
+    color: var(--makeup-white);
+}
+
+.makeup-tag {
+    display: inline-block;
+    color: var(--makeup-primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.makeup-hero .makeup-tag {
+    color: #ffd4df;
+}
+
+.makeup-hero h1 {
+    font-size: clamp(40px, 6vw, 68px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.makeup-hero h1 span {
+    color: #f2aec1;
+}
+
+.makeup-hero p {
+    max-width: 510px;
+    color: #f5e8ed;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.makeup-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 28px;
+    background: var(--makeup-primary);
+    color: var(--makeup-white);
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: .3s ease;
+}
+
+.makeup-btn:hover {
+    background: var(--makeup-dark);
+    transform: translateY(-3px);
+}
+
+
+/* INTRO */
+
+.makeup-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    padding: 90px 8%;
+}
+
+.makeup-intro-image {
+    height: 440px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.makeup-intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s ease;
+}
+
+.makeup-intro-image:hover img {
+    transform: scale(1.05);
+}
+
+.makeup-intro-content h2 {
+    color: var(--makeup-dark);
+    font-size: clamp(30px, 4vw, 42px);
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.makeup-intro-content h2 span,
+.section-heading h2 span {
+    color: var(--makeup-primary);
+}
+
+.makeup-intro-content p {
+    color: var(--makeup-text);
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.makeup-text-link {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 15px;
+    color: var(--makeup-primary);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.makeup-text-link:hover {
+    color: var(--makeup-dark);
+}
+
+
+/* SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+    padding: 0 15px;
+}
+
+.section-heading h2 {
+    color: var(--makeup-dark);
+    font-size: clamp(28px, 4vw, 40px);
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: var(--makeup-text);
+    line-height: 1.7;
+}
+
+
+/* CATEGORIES */
+
+.makeup-categories {
+    padding: 85px 8%;
+    background: var(--makeup-light);
+}
+
+.makeup-category-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.makeup-category {
+    border: 1px solid #f0dce2;
+    background: var(--makeup-white);
+    color: var(--makeup-dark);
+    padding: 25px 12px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s ease;
+}
+
+.makeup-category i {
+    font-size: 27px;
+    color: var(--makeup-primary);
+}
+
+.makeup-category:hover,
+.makeup-category.active {
+    background: var(--makeup-primary);
+    color: var(--makeup-white);
+    border-color: var(--makeup-primary);
+    transform: translateY(-5px);
+}
+
+.makeup-category:hover i,
+.makeup-category.active i {
+    color: var(--makeup-white);
+}
+
+
+/* SERVICES */
+
+.makeup-services {
+    padding: 90px 8%;
+}
+
+.makeup-service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.makeup-service-card {
+    background: var(--makeup-white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(56, 38, 48, .08);
+    transition: .3s ease;
+}
+
+.makeup-service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(56, 38, 48, .13);
+}
+
+.makeup-service-image {
+    height: 240px;
+    position: relative;
+    overflow: hidden;
+}
+
+.makeup-service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s ease;
+}
+
+.makeup-service-card:hover .makeup-service-image img {
+    transform: scale(1.07);
+}
+
+.makeup-label {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--makeup-primary);
+    color: var(--makeup-white);
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.makeup-service-info {
+    padding: 23px;
+}
+
+.makeup-service-info h3 {
+    color: var(--makeup-dark);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.makeup-service-info > p {
+    color: var(--makeup-text);
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 48px;
+}
+
+.makeup-service-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 20px 0;
+    padding: 14px 0;
+    border-top: 1px solid #f1e6e9;
+    border-bottom: 1px solid #f1e6e9;
+}
+
+.makeup-service-meta span {
+    color: var(--makeup-text);
+    font-size: 13px;
+}
+
+.makeup-service-meta span i {
+    color: var(--makeup-primary);
+    margin-right: 5px;
+}
+
+.makeup-service-meta strong {
+    color: var(--makeup-primary);
+    font-size: 19px;
+}
+
+.makeup-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.makeup-details-btn,
+.makeup-book-btn {
+    flex: 1;
+    text-align: center;
+    padding: 12px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.makeup-details-btn {
+    border: 1px solid var(--makeup-primary);
+    background: transparent;
+    color: var(--makeup-primary);
+}
+
+.makeup-details-btn:hover {
+    background: var(--makeup-light);
+}
+
+.makeup-book-btn {
+    display: inline-block;
+    border: 1px solid var(--makeup-primary);
+    background: var(--makeup-primary);
+    color: var(--makeup-white);
+}
+
+.makeup-book-btn:hover {
+    background: var(--makeup-dark);
+    border-color: var(--makeup-dark);
+}
+
+
+/* WHY CHOOSE US */
+
+.makeup-why {
+    padding: 85px 8%;
+    background: var(--makeup-light);
+}
+
+.makeup-why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.makeup-why-card {
+    text-align: center;
+    background: var(--makeup-white);
+    padding: 35px 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(56, 38, 48, .05);
+    transition: .3s ease;
+}
+
+.makeup-why-card:hover {
+    transform: translateY(-6px);
+}
+
+.makeup-why-card i {
+    font-size: 32px;
+    color: var(--makeup-primary);
+    margin-bottom: 18px;
+}
+
+.makeup-why-card h3 {
+    color: var(--makeup-dark);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.makeup-why-card p {
+    color: var(--makeup-text);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* FAQ */
+
+.makeup-faq {
+    padding: 90px 8%;
+}
+
+.makeup-faq-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.makeup-faq-item {
+    border: 1px solid #f0dce2;
+    border-radius: 7px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    background: var(--makeup-white);
+}
+
+.makeup-faq-question {
+    width: 100%;
+    border: none;
+    background: transparent;
+    padding: 20px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    color: var(--makeup-dark);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.makeup-faq-question i {
+    color: var(--makeup-primary);
+    transition: .3s ease;
+}
+
+.makeup-faq-item.active .makeup-faq-question i {
+    transform: rotate(45deg);
+}
+
+.makeup-faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .35s ease;
+}
+
+.makeup-faq-answer p {
+    padding: 0 22px 20px;
+    color: var(--makeup-text);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* CTA */
+
+.makeup-cta {
+    padding: 85px 8%;
+    text-align: center;
+    color: var(--makeup-white);
+    background:
+        linear-gradient(rgba(56, 38, 48, .84), rgba(56, 38, 48, .84)),
+        url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1600&q=85");
+    background-size: cover;
+    background-position: center;
+}
+
+.makeup-cta-content h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    margin-bottom: 15px;
+}
+
+.makeup-cta-content p {
+    color: #f5dfe6;
+    margin-bottom: 28px;
+    line-height: 1.7;
+}
+
+
+/* DETAILS MODAL */
+
+.makeup-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, .65);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.makeup-modal.show {
+    display: flex;
+}
+
+.makeup-modal-content {
+    position: relative;
+    background: var(--makeup-white);
+    width: 100%;
+    max-width: 480px;
+    padding: 40px;
+    border-radius: 12px;
+    animation: makeupModalOpen .3s ease;
+}
+
+@keyframes makeupModalOpen {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.makeup-modal-close {
+    position: absolute;
+    top: 15px;
+    right: 17px;
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    color: var(--makeup-dark);
+    cursor: pointer;
+}
+
+.makeup-modal-content h2 {
+    color: var(--makeup-dark);
+    font-size: 27px;
+    margin: 10px 0 15px;
+}
+
+.makeup-modal-content > p {
+    color: var(--makeup-text);
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.makeup-modal-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 0;
+    margin-bottom: 20px;
+    border-top: 1px solid #f1e6e9;
+    border-bottom: 1px solid #f1e6e9;
+}
+
+.makeup-modal-meta span {
+    color: var(--makeup-text);
+}
+
+.makeup-modal-meta strong {
+    color: var(--makeup-primary);
+    font-size: 20px;
+}
+
+.makeup-modal-content .makeup-book-btn {
+    display: block;
+    width: 100%;
+}
+
+
+/* SCROLL TO TOP */
+
+.makeup-scroll-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: var(--makeup-primary);
+    color: var(--makeup-white);
+    font-size: 17px;
+    cursor: pointer;
+    z-index: 1000;
+    display: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .15);
+    transition: .3s ease;
+}
+
+.makeup-scroll-top.show {
+    display: block;
+}
+
+.makeup-scroll-top:hover {
+    background: var(--makeup-dark);
+    transform: translateY(-4px);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+
+    .makeup-hero {
+        min-height: 500px;
+        padding: 70px 6%;
+    }
+
+    .makeup-intro {
+        gap: 35px;
+        padding: 70px 6%;
+    }
+
+    .makeup-categories,
+    .makeup-services,
+    .makeup-why,
+    .makeup-faq {
+        padding: 70px 6%;
+    }
+
+    .makeup-service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .makeup-category-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .makeup-why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .makeup-hero {
+        min-height: 470px;
+        padding: 60px 6%;
+        background-position: 60% center;
+    }
+
+    .makeup-hero h1 {
+        font-size: 40px;
+    }
+
+    .makeup-hero p {
+        font-size: 14px;
+    }
+
+    .makeup-intro {
+        grid-template-columns: 1fr;
+        padding: 60px 6%;
+    }
+
+    .makeup-intro-image {
+        height: 300px;
+    }
+
+    .makeup-categories,
+    .makeup-services,
+    .makeup-why,
+    .makeup-faq {
+        padding: 60px 5%;
+    }
+
+    .makeup-category-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .makeup-category {
+        padding: 20px 8px;
+        font-size: 12px;
+    }
+
+    .makeup-service-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .makeup-service-image {
+        height: 250px;
+    }
+
+    .makeup-why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .makeup-cta {
+        padding: 65px 6%;
+    }
+
+    .makeup-modal-content {
+        padding: 30px 22px;
+    }
+
+    .makeup-faq-question {
+        font-size: 14px;
+        padding: 17px;
+    }
+
+    .makeup-actions {
+        gap: 8px;
+    }
+
+    .makeup-details-btn,
+    .makeup-book-btn {
+        font-size: 12px;
+        padding: 12px 7px;
+    }
+}

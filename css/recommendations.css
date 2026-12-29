@@ -1,0 +1,889 @@
+/* =========================================================
+   GLOW360 - RECOMMENDATIONS PAGE
+   Page Specific CSS
+   ========================================================= */
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.recommendation-hero {
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 85px 0;
+
+    background:
+        radial-gradient(
+            circle at 85% 25%,
+            rgba(153, 74, 105, 0.12),
+            transparent 32%
+        ),
+        linear-gradient(
+            135deg,
+            #fff8fa 0%,
+            #f8edf2 100%
+        );
+}
+
+.recommendation-hero .container {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.2fr)
+        minmax(260px, 0.8fr);
+
+    gap: 50px;
+
+    align-items: center;
+}
+
+.recommendation-hero-content {
+    max-width: 680px;
+}
+
+.recommendation-hero h1 {
+    margin: 12px 0 20px;
+
+    color: var(--text-dark);
+
+    font-family: var(--heading-font);
+
+    font-size: clamp(
+        2.7rem,
+        5vw,
+        4.5rem
+    );
+
+    font-weight: 500;
+
+    line-height: 1.05;
+
+    letter-spacing: -1.5px;
+}
+
+.recommendation-hero h1 span {
+    color: var(--primary);
+
+    font-style: italic;
+}
+
+.recommendation-hero p {
+    max-width: 570px;
+
+    margin: 0;
+
+    color: var(--text-muted);
+
+    font-size: 0.86rem;
+
+    line-height: 1.9;
+}
+
+.result-actions {
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 30px;
+}
+
+
+/* =========================================================
+   HERO ICON
+   ========================================================= */
+
+.recommendation-hero-icon {
+    min-height: 300px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+.recommendation-hero-icon::before {
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    border-radius: 50%;
+
+    background: rgba(153, 74, 105, 0.08);
+}
+
+.recommendation-hero-icon::after {
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    border: 1px solid rgba(153, 74, 105, 0.18);
+
+    border-radius: 50%;
+}
+
+.recommendation-circle {
+    position: relative;
+
+    z-index: 2;
+
+    width: 150px;
+    height: 150px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            145deg,
+            #75445d,
+            #432735
+        );
+
+    color: #fff;
+
+    box-shadow:
+        0 25px 55px rgba(65, 35, 48, 0.22);
+}
+
+.recommendation-circle i {
+    color: #f4cfdd;
+
+    font-size: 2.4rem;
+}
+
+
+/* =========================================================
+   PROFILE SUMMARY
+   ========================================================= */
+
+.profile-summary-section {
+    padding: 80px 0;
+
+    background: #fff;
+}
+
+.profile-summary-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+
+    margin-top: 40px;
+}
+
+.profile-card {
+    position: relative;
+
+    padding: 24px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 17px;
+
+    background: #fff;
+
+    transition: var(--transition);
+}
+
+.profile-card:hover {
+    transform: translateY(-4px);
+
+    border-color:
+        rgba(153, 74, 105, 0.22);
+
+    box-shadow:
+        0 15px 35px rgba(60, 30, 44, 0.07);
+}
+
+.profile-card-icon {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 16px;
+
+    border-radius: 12px;
+
+    background: #faf0f4;
+
+    color: var(--primary);
+
+    font-size: 0.9rem;
+}
+
+.profile-card-label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: var(--text-muted);
+
+    font-size: 0.58rem;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
+
+.profile-card-value {
+    color: var(--text-dark);
+
+    font-family: var(--heading-font);
+
+    font-size: 1.15rem;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   COMMON RECOMMENDATION SECTIONS
+   ========================================================= */
+
+.recommended-services-section,
+.recommended-products-section {
+    padding: 80px 0;
+}
+
+.recommended-services-section {
+    background: #faf6f8;
+}
+
+.recommended-products-section {
+    background: #fff;
+}
+
+
+/* =========================================================
+   SECTION HEADING
+   ========================================================= */
+
+.recommended-services-section .section-heading,
+.recommended-products-section .section-heading {
+    display: flex;
+
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 30px;
+
+    margin-bottom: 40px;
+}
+
+.recommended-services-section .section-heading h2,
+.recommended-products-section .section-heading h2 {
+    margin-top: 8px;
+
+    color: var(--text-dark);
+
+    font-family: var(--heading-font);
+
+    font-size: 2.25rem;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   SERVICE GRID
+   ========================================================= */
+
+.recommendation-service-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+
+/* =========================================================
+   SERVICE CARD
+   ========================================================= */
+
+.recommendation-service-card {
+    overflow: hidden;
+
+    border: 1px solid var(--border);
+
+    border-radius: 18px;
+
+    background: #fff;
+
+    box-shadow:
+        0 8px 25px rgba(60, 30, 44, 0.04);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.recommendation-service-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 18px 40px rgba(60, 30, 44, 0.09);
+}
+
+.recommendation-service-image {
+    position: relative;
+
+    height: 210px;
+
+    overflow: hidden;
+
+    background: #f5e9ee;
+}
+
+.recommendation-service-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+.recommendation-service-card:hover
+.recommendation-service-image img {
+    transform: scale(1.05);
+}
+
+.recommendation-badge {
+    position: absolute;
+
+    top: 14px;
+    left: 14px;
+
+    padding: 7px 10px;
+
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.92);
+
+    color: var(--primary);
+
+    font-size: 0.55rem;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.6px;
+}
+
+.recommendation-service-content {
+    padding: 22px;
+}
+
+.recommendation-service-content h3 {
+    margin: 0 0 8px;
+
+    color: var(--text-dark);
+
+    font-family: var(--heading-font);
+
+    font-size: 1.25rem;
+
+    font-weight: 600;
+}
+
+.recommendation-service-content p {
+    min-height: 42px;
+
+    margin: 0 0 18px;
+
+    color: var(--text-muted);
+
+    font-size: 0.66rem;
+
+    line-height: 1.65;
+}
+
+.recommendation-service-meta {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid var(--border);
+}
+
+.recommendation-price {
+    color: var(--primary);
+
+    font-size: 0.82rem;
+
+    font-weight: 800;
+}
+
+.recommendation-service-meta .btn {
+    min-height: 36px;
+
+    padding: 0 13px;
+
+    font-size: 0.58rem;
+}
+
+
+/* =========================================================
+   PRODUCT GRID
+   ========================================================= */
+
+.recommendation-product-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+
+/* =========================================================
+   PRODUCT CARD
+   ========================================================= */
+
+.recommendation-product-card {
+    position: relative;
+
+    overflow: hidden;
+
+    border: 1px solid var(--border);
+
+    border-radius: 17px;
+
+    background: #fff;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.recommendation-product-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 16px 35px rgba(60, 30, 44, 0.08);
+}
+
+.recommendation-product-image {
+    height: 220px;
+
+    overflow: hidden;
+
+    background: #faf4f6;
+}
+
+.recommendation-product-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.45s ease;
+}
+
+.recommendation-product-card:hover
+.recommendation-product-image img {
+    transform: scale(1.05);
+}
+
+.product-recommendation-tag {
+    position: absolute;
+
+    top: 12px;
+    left: 12px;
+
+    padding: 6px 9px;
+
+    border-radius: 15px;
+
+    background: var(--primary);
+
+    color: #fff;
+
+    font-size: 0.5rem;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+}
+
+.recommendation-product-content {
+    padding: 18px;
+}
+
+.recommendation-product-content h3 {
+    margin: 0 0 6px;
+
+    color: var(--text-dark);
+
+    font-family: var(--heading-font);
+
+    font-size: 1.05rem;
+
+    font-weight: 600;
+}
+
+.recommendation-product-content p {
+    margin: 0 0 15px;
+
+    color: var(--text-muted);
+
+    font-size: 0.61rem;
+
+    line-height: 1.5;
+}
+
+.recommendation-product-bottom {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+}
+
+.recommendation-product-price {
+    color: var(--primary);
+
+    font-size: 0.78rem;
+
+    font-weight: 800;
+}
+
+.add-recommended-product {
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--primary);
+
+    border-radius: 9px;
+
+    background: var(--primary);
+
+    color: #fff;
+
+    cursor: pointer;
+
+    transition: var(--transition);
+}
+
+.add-recommended-product:hover {
+    background: var(--primary-dark);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.recommendation-empty {
+    display: none;
+
+    padding: 55px 20px;
+
+    border: 1px dashed var(--border);
+
+    border-radius: 18px;
+
+    text-align: center;
+}
+
+.recommendation-empty.show {
+    display: block;
+}
+
+.recommendation-empty i {
+    margin-bottom: 15px;
+
+    color: var(--primary);
+
+    font-size: 2rem;
+}
+
+.recommendation-empty h3 {
+    margin: 0 0 8px;
+
+    color: var(--text-dark);
+
+    font-family: var(--heading-font);
+
+    font-size: 1.4rem;
+}
+
+.recommendation-empty p {
+    margin: 0 0 20px;
+
+    color: var(--text-muted);
+
+    font-size: 0.68rem;
+}
+
+
+/* =========================================================
+   CTA
+   ========================================================= */
+
+.recommendation-cta {
+    padding: 90px 0;
+
+    background:
+        linear-gradient(
+            135deg,
+            #5c3448,
+            #3c2430
+        );
+
+    color: #fff;
+
+    text-align: center;
+}
+
+.recommendation-cta-content {
+    max-width: 680px;
+
+    margin: auto;
+}
+
+.recommendation-cta .section-eyebrow {
+    color: #e7bdce;
+}
+
+.recommendation-cta h2 {
+    margin: 10px 0 16px;
+
+    color: #fff;
+
+    font-family: var(--heading-font);
+
+    font-size: clamp(
+        2rem,
+        4vw,
+        3.2rem
+    );
+
+    font-weight: 500;
+
+    line-height: 1.1;
+}
+
+.recommendation-cta p {
+    max-width: 550px;
+
+    margin: 0 auto;
+
+    color: rgba(255, 255, 255, 0.72);
+
+    font-size: 0.76rem;
+
+    line-height: 1.8;
+}
+
+.cta-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 30px;
+}
+
+.btn-light {
+    border: 1px solid #fff;
+
+    background: #fff;
+
+    color: #4c2a3a;
+}
+
+.btn-light:hover {
+    background: transparent;
+
+    color: #fff;
+}
+
+.btn-outline-light {
+    border: 1px solid rgba(255, 255, 255, 0.55);
+
+    background: transparent;
+
+    color: #fff;
+}
+
+.btn-outline-light:hover {
+    border-color: #fff;
+
+    background: rgba(255, 255, 255, 0.1);
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .recommendation-product-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .recommendation-service-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .profile-summary-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+    .recommendation-hero {
+        padding: 65px 0;
+    }
+
+    .recommendation-hero .container {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+    }
+
+    .recommendation-hero-content {
+        max-width: 100%;
+    }
+
+    .recommendation-hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .result-actions {
+        justify-content: center;
+    }
+
+    .recommendation-hero-icon {
+        min-height: 230px;
+    }
+
+    .recommendation-hero-icon::before {
+        width: 230px;
+        height: 230px;
+    }
+
+    .recommendation-hero-icon::after {
+        width: 170px;
+        height: 170px;
+    }
+
+    .recommendation-circle {
+        width: 115px;
+        height: 115px;
+    }
+
+    .recommended-services-section .section-heading,
+    .recommended-products-section .section-heading {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 560px) {
+
+    .recommendation-hero h1 {
+        font-size: 2.35rem;
+    }
+
+    .profile-summary-section,
+    .recommended-services-section,
+    .recommended-products-section {
+        padding: 55px 0;
+    }
+
+    .profile-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recommendation-service-grid,
+    .recommendation-product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recommendation-service-image {
+        height: 230px;
+    }
+
+    .recommendation-product-image {
+        height: 250px;
+    }
+
+    .recommendation-cta {
+        padding: 65px 0;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+    }
+
+    .cta-buttons .btn {
+        width: 100%;
+    }
+
+}
