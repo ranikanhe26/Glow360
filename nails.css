@@ -1,0 +1,718 @@
+/* ==============================
+   NAILS PAGE - GLOW360
+============================== */
+
+:root {
+    --nail-primary: #c46b83;
+    --nail-dark: #35232b;
+    --nail-light: #fff5f7;
+    --nail-text: #777;
+    --nail-white: #fff;
+}
+
+.nails-hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background:
+        linear-gradient(90deg, rgba(30, 17, 23, .78), rgba(30, 17, 23, .12)),
+        url("https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1800&q=90");
+    background-size: cover;
+    background-position: center;
+}
+
+.nails-hero-content {
+    max-width: 600px;
+    color: var(--nail-white);
+}
+
+.section-tag {
+    display: inline-block;
+    color: var(--nail-primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.nails-hero .section-tag {
+    color: #ffd5df;
+}
+
+.nails-hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.nails-hero h1 span {
+    color: #f2a9bd;
+}
+
+.nails-hero p {
+    max-width: 500px;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #f4e9ed;
+}
+
+.nails-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 28px;
+    background: var(--nail-primary);
+    color: var(--nail-white);
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s ease;
+}
+
+.nails-btn:hover {
+    background: var(--nail-dark);
+    transform: translateY(-3px);
+}
+
+
+/* ==============================
+   INTRO SECTION
+============================== */
+
+.nails-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    padding: 90px 8%;
+}
+
+.nails-intro-image {
+    height: 440px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.nails-intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s ease;
+}
+
+.nails-intro-image:hover img {
+    transform: scale(1.05);
+}
+
+.nails-intro-content h2 {
+    color: var(--nail-dark);
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.nails-intro-content h2 span,
+.section-heading h2 span {
+    color: var(--nail-primary);
+}
+
+.nails-intro-content p {
+    color: var(--nail-text);
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.nails-text-link {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 15px;
+    color: var(--nail-primary);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.nails-text-link:hover {
+    color: var(--nail-dark);
+}
+
+
+/* ==============================
+   SECTION HEADING
+============================== */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+    padding: 0 15px;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    color: var(--nail-dark);
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: var(--nail-text);
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   CATEGORY SECTION
+============================== */
+
+.nail-categories {
+    padding: 85px 8%;
+    background: var(--nail-light);
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.category-card {
+    border: 1px solid #f0dce2;
+    background: var(--nail-white);
+    padding: 25px 12px;
+    border-radius: 10px;
+    color: var(--nail-dark);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s ease;
+}
+
+.category-card i {
+    font-size: 27px;
+    color: var(--nail-primary);
+}
+
+.category-card:hover,
+.category-card.active {
+    background: var(--nail-primary);
+    color: var(--nail-white);
+    border-color: var(--nail-primary);
+    transform: translateY(-5px);
+}
+
+.category-card:hover i,
+.category-card.active i {
+    color: var(--nail-white);
+}
+
+
+/* ==============================
+   NAIL SERVICE CARDS
+============================== */
+
+.nail-services {
+    padding: 90px 8%;
+}
+
+.nail-service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.nail-service-card {
+    background: var(--nail-white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(53, 35, 43, .08);
+    transition: .3s ease;
+}
+
+.nail-service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(53, 35, 43, .13);
+}
+
+.service-image {
+    height: 240px;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s ease;
+}
+
+.nail-service-card:hover .service-image img {
+    transform: scale(1.07);
+}
+
+.service-label {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--nail-primary);
+    color: var(--nail-white);
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.service-info {
+    padding: 23px;
+}
+
+.service-info h3 {
+    color: var(--nail-dark);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.service-info > p {
+    color: var(--nail-text);
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 48px;
+}
+
+.service-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 20px 0;
+    padding: 14px 0;
+    border-top: 1px solid #f1e6e9;
+    border-bottom: 1px solid #f1e6e9;
+}
+
+.service-meta span {
+    color: var(--nail-text);
+    font-size: 13px;
+}
+
+.service-meta span i {
+    color: var(--nail-primary);
+    margin-right: 5px;
+}
+
+.service-meta strong {
+    color: var(--nail-primary);
+    font-size: 19px;
+}
+
+.service-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.details-btn,
+.book-btn {
+    flex: 1;
+    text-align: center;
+    padding: 12px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.details-btn {
+    border: 1px solid var(--nail-primary);
+    background: transparent;
+    color: var(--nail-primary);
+}
+
+.details-btn:hover {
+    background: var(--nail-light);
+}
+
+.book-btn {
+    display: inline-block;
+    border: 1px solid var(--nail-primary);
+    background: var(--nail-primary);
+    color: var(--nail-white);
+}
+
+.book-btn:hover {
+    background: var(--nail-dark);
+    border-color: var(--nail-dark);
+}
+
+
+/* ==============================
+   WHY CHOOSE US
+============================== */
+
+.nails-why {
+    padding: 85px 8%;
+    background: var(--nail-light);
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.why-card {
+    text-align: center;
+    background: var(--nail-white);
+    padding: 35px 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(53, 35, 43, .05);
+    transition: .3s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-6px);
+}
+
+.why-card i {
+    font-size: 32px;
+    color: var(--nail-primary);
+    margin-bottom: 18px;
+}
+
+.why-card h3 {
+    color: var(--nail-dark);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    color: var(--nail-text);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   FAQ SECTION
+============================== */
+
+.nails-faq {
+    padding: 90px 8%;
+}
+
+.faq-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.nail-faq-item {
+    border: 1px solid #f0dce2;
+    border-radius: 7px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    background: var(--nail-white);
+}
+
+.nail-faq-question {
+    width: 100%;
+    border: none;
+    background: transparent;
+    padding: 20px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    color: var(--nail-dark);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.nail-faq-question i {
+    color: var(--nail-primary);
+    transition: .3s ease;
+}
+
+.nail-faq-item.active .nail-faq-question i {
+    transform: rotate(45deg);
+}
+
+.nail-faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .35s ease;
+}
+
+.nail-faq-answer p {
+    padding: 0 22px 20px;
+    color: var(--nail-text);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ==============================
+   CTA SECTION
+============================== */
+
+.nails-cta {
+    padding: 85px 8%;
+    text-align: center;
+    color: var(--nail-white);
+    background:
+        linear-gradient(rgba(53, 35, 43, .83), rgba(53, 35, 43, .83)),
+        url("https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1600&q=85");
+    background-size: cover;
+    background-position: center;
+}
+
+.nails-cta-content h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    margin-bottom: 15px;
+}
+
+.nails-cta-content p {
+    color: #f5dfe6;
+    margin-bottom: 28px;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   SERVICE DETAILS MODAL
+============================== */
+
+.nail-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, .65);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.nail-modal.show {
+    display: flex;
+}
+
+.nail-modal-content {
+    position: relative;
+    background: var(--nail-white);
+    width: 100%;
+    max-width: 480px;
+    padding: 40px;
+    border-radius: 12px;
+    animation: nailModalOpen .3s ease;
+}
+
+@keyframes nailModalOpen {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.nail-modal-close {
+    position: absolute;
+    top: 15px;
+    right: 17px;
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    color: var(--nail-dark);
+    cursor: pointer;
+}
+
+.nail-modal-content h2 {
+    color: var(--nail-dark);
+    font-size: 27px;
+    margin: 10px 0 15px;
+}
+
+.nail-modal-content > p {
+    color: var(--nail-text);
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.modal-service-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 0;
+    margin-bottom: 20px;
+    border-top: 1px solid #f1e6e9;
+    border-bottom: 1px solid #f1e6e9;
+}
+
+.modal-service-meta span {
+    color: var(--nail-text);
+}
+
+.modal-service-meta strong {
+    color: var(--nail-primary);
+    font-size: 20px;
+}
+
+.nail-modal-content .book-btn {
+    width: 100%;
+}
+
+
+/* ==============================
+   SCROLL TO TOP
+============================== */
+
+.scroll-top-btn {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: var(--nail-primary);
+    color: var(--nail-white);
+    font-size: 17px;
+    cursor: pointer;
+    z-index: 1000;
+    display: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .15);
+    transition: .3s ease;
+}
+
+.scroll-top-btn.show {
+    display: block;
+}
+
+.scroll-top-btn:hover {
+    background: var(--nail-dark);
+    transform: translateY(-4px);
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 992px) {
+    .nails-hero {
+        min-height: 500px;
+        padding: 70px 6%;
+    }
+
+    .nails-intro {
+        gap: 35px;
+        padding: 70px 6%;
+    }
+
+    .nail-categories,
+    .nail-services,
+    .nails-why,
+    .nails-faq {
+        padding: 70px 6%;
+    }
+
+    .nail-service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .nails-hero {
+        min-height: 480px;
+        padding: 60px 6%;
+        background-position: 60% center;
+    }
+
+    .nails-hero h1 {
+        font-size: 42px;
+    }
+
+    .nails-hero p {
+        font-size: 14px;
+    }
+
+    .nails-intro {
+        grid-template-columns: 1fr;
+        padding: 60px 6%;
+    }
+
+    .nails-intro-image {
+        height: 300px;
+    }
+
+    .nail-categories,
+    .nail-services,
+    .nails-why,
+    .nails-faq {
+        padding: 60px 5%;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .category-card {
+        padding: 20px 8px;
+        font-size: 12px;
+    }
+
+    .nail-service-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .service-image {
+        height: 250px;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nails-cta {
+        padding: 65px 6%;
+    }
+
+    .nail-modal-content {
+        padding: 30px 22px;
+    }
+
+    .nail-faq-question {
+        font-size: 14px;
+        padding: 17px;
+    }
+
+    .service-actions {
+        gap: 8px;
+    }
+
+    .details-btn,
+    .book-btn {
+        font-size: 12px;
+        padding: 12px 7px;
+    }
+}

@@ -1,0 +1,1002 @@
+/* =========================================================
+   BEAUTICIAN DETAILS PAGE
+   Glow360 - All-in-One Smart Salon
+   ========================================================= */
+
+
+/* =========================================================
+   BREADCRUMB
+   ========================================================= */
+
+.beautician-details-breadcrumb {
+    padding: 18px 0;
+    background: #faf7f8;
+    border-bottom: 1px solid #eee5e8;
+}
+
+.details-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    font-size: 14px;
+    color: #777;
+}
+
+.details-breadcrumb a {
+    color: #777;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.details-breadcrumb a:hover {
+    color: #c58b9f;
+}
+
+.details-breadcrumb i {
+    font-size: 10px;
+    color: #aaa;
+}
+
+.details-breadcrumb span {
+    color: #b76e88;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   PROFILE SECTION
+   ========================================================= */
+
+.beautician-profile {
+    background: #fff;
+}
+
+.beautician-profile-card {
+    display: grid;
+    grid-template-columns: 430px 1fr;
+    gap: 55px;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #eee5e8;
+    border-radius: 28px;
+    padding: 38px;
+    box-shadow: 0 15px 45px rgba(80, 50, 60, 0.07);
+}
+
+
+/* =========================================================
+   PROFILE IMAGE
+   ========================================================= */
+
+.profile-image-wrapper {
+    position: relative;
+}
+
+.profile-image {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 24px;
+    background: #f6eef1;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.profile-image:hover img {
+    transform: scale(1.04);
+}
+
+
+/* STATUS */
+
+.profile-status {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 14px;
+    background: #fff;
+    color: #3d9161;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.12);
+}
+
+.profile-status::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #49ad70;
+}
+
+
+/* FAVOURITE */
+
+.profile-favourite {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 0;
+    border-radius: 50%;
+
+    background: #fff;
+    color: #b76e88;
+
+    font-size: 18px;
+    cursor: pointer;
+
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.12);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.profile-favourite:hover {
+    transform: translateY(-2px);
+}
+
+.profile-favourite.active {
+    background: #b76e88;
+    color: #fff;
+}
+
+.profile-favourite.active i {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+}
+
+
+/* =========================================================
+   PROFILE INFO
+   ========================================================= */
+
+.profile-info {
+    padding: 10px 5px;
+}
+
+.section-eyebrow {
+    display: inline-block;
+    margin-bottom: 10px;
+
+    color: #b76e88;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.profile-info h1 {
+    margin: 0 0 8px;
+
+    color: #2f2428;
+
+    font-size: clamp(34px, 4vw, 52px);
+    line-height: 1.1;
+}
+
+.profile-specialty {
+    margin: 0 0 17px;
+
+    color: #8a6975;
+
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   RATING
+   ========================================================= */
+
+.profile-rating {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-bottom: 30px;
+
+    color: #777;
+    font-size: 14px;
+}
+
+.rating-stars {
+    display: flex;
+    gap: 3px;
+    color: #e6aa43;
+}
+
+.rating-stars i {
+    font-size: 14px;
+}
+
+.profile-rating strong {
+    color: #30272a;
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   QUICK INFORMATION
+   ========================================================= */
+
+.profile-quick-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+
+    padding: 20px 0;
+
+    border-top: 1px solid #eee5e8;
+    border-bottom: 1px solid #eee5e8;
+}
+
+.quick-info-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.quick-info-item > i {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    background: #f8edf1;
+    color: #b76e88;
+
+    border-radius: 12px;
+}
+
+.quick-info-item div {
+    min-width: 0;
+}
+
+.quick-info-item span {
+    display: block;
+    margin-bottom: 3px;
+
+    color: #999;
+    font-size: 11px;
+}
+
+.quick-info-item strong {
+    display: block;
+
+    color: #43373b;
+    font-size: 13px;
+    line-height: 1.3;
+}
+
+
+/* =========================================================
+   ABOUT
+   ========================================================= */
+
+.profile-about {
+    padding-top: 24px;
+}
+
+.profile-about h2 {
+    margin: 0 0 8px;
+
+    color: #30272a;
+    font-size: 21px;
+}
+
+.profile-about p {
+    max-width: 720px;
+    margin: 0;
+
+    color: #777;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   PROFILE ACTIONS
+   ========================================================= */
+
+.profile-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin-top: 28px;
+}
+
+.profile-actions .btn {
+    min-height: 50px;
+    padding: 0 25px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    border-radius: 50px;
+    text-decoration: none;
+}
+
+.profile-back-btn {
+    min-height: 50px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 0 20px;
+
+    border: 1px solid #e5d9dd;
+    border-radius: 50px;
+
+    color: #66565c;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.profile-back-btn:hover {
+    border-color: #c58b9f;
+    color: #b76e88;
+    background: #fff8fa;
+}
+
+
+/* =========================================================
+   SECTION HEADINGS
+   ========================================================= */
+
+.beautician-specializations,
+.beautician-services,
+.beautician-portfolio {
+    background: #fcfafb;
+}
+
+.beautician-specializations .section-heading,
+.beautician-services .section-heading,
+.beautician-portfolio .section-heading {
+    max-width: 700px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin: 0 0 10px;
+
+    color: #30272a;
+    font-size: clamp(28px, 4vw, 40px);
+}
+
+.section-heading p {
+    margin: 0;
+
+    color: #7d7075;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   SPECIALIZATIONS
+   ========================================================= */
+
+.specialization-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.specialization-card {
+    padding: 28px 22px;
+
+    text-align: center;
+
+    background: #fff;
+
+    border: 1px solid #eee5e8;
+    border-radius: 20px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.specialization-card:hover {
+    transform: translateY(-6px);
+
+    border-color: #e4c4cf;
+
+    box-shadow: 0 14px 35px rgba(80, 50, 60, 0.08);
+}
+
+.specialization-icon {
+    width: 62px;
+    height: 62px;
+
+    margin: 0 auto 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    background: #f8edf1;
+    color: #b76e88;
+
+    font-size: 24px;
+}
+
+.specialization-card h3 {
+    margin: 0 0 7px;
+
+    color: #3a2d32;
+    font-size: 17px;
+}
+
+.specialization-card p {
+    margin: 0;
+
+    color: #888;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   SERVICES
+   ========================================================= */
+
+.beautician-service-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.beautician-service-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 22px 24px;
+
+    background: #fff;
+
+    border: 1px solid #eee5e8;
+    border-radius: 18px;
+
+    transition: 0.3s ease;
+}
+
+.beautician-service-card:hover {
+    transform: translateY(-3px);
+
+    border-color: #dfbdc9;
+
+    box-shadow: 0 10px 28px rgba(80, 50, 60, 0.07);
+}
+
+.service-card-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.service-card-icon {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    background: #f8edf1;
+    color: #b76e88;
+
+    border-radius: 14px;
+}
+
+.service-card-info h3 {
+    margin: 0 0 5px;
+
+    color: #3a2d32;
+    font-size: 16px;
+}
+
+.service-card-info span {
+    color: #999;
+    font-size: 13px;
+}
+
+.service-card-price {
+    color: #b76e88;
+    font-size: 18px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   PORTFOLIO
+   ========================================================= */
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.portfolio-item {
+    position: relative;
+
+    height: 310px;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background: #f6eef1;
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+.portfolio-item:hover img {
+    transform: scale(1.07);
+}
+
+.portfolio-overlay {
+    position: absolute;
+    inset: auto 0 0 0;
+
+    padding: 45px 20px 20px;
+
+    background: linear-gradient(
+        to top,
+        rgba(35, 25, 29, 0.8),
+        rgba(35, 25, 29, 0)
+    );
+
+    color: #fff;
+
+    opacity: 0;
+
+    transition: opacity 0.3s ease;
+}
+
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+}
+
+.portfolio-overlay h3 {
+    margin: 0 0 4px;
+
+    font-size: 17px;
+}
+
+.portfolio-overlay span {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+
+/* =========================================================
+   AVAILABILITY
+   ========================================================= */
+
+.beautician-availability {
+    background: #fff;
+}
+
+.availability-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    padding: 32px 38px;
+
+    border-radius: 25px;
+
+    background: linear-gradient(
+        135deg,
+        #fff4f7,
+        #f9edf2
+    );
+
+    border: 1px solid #eedde3;
+}
+
+.availability-icon {
+    width: 70px;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 20px;
+
+    background: #fff;
+    color: #b76e88;
+
+    font-size: 28px;
+
+    box-shadow: 0 8px 20px rgba(80, 50, 60, 0.07);
+}
+
+.availability-content {
+    flex: 1;
+}
+
+.availability-content .section-eyebrow {
+    margin-bottom: 5px;
+}
+
+.availability-content h2 {
+    margin: 0 0 6px;
+
+    color: #34282d;
+    font-size: 25px;
+}
+
+.availability-content p {
+    margin: 0;
+
+    color: #7c6d73;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.availability-card .btn {
+    min-height: 50px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 0 25px;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   EMPTY / LOADING STATES
+   ========================================================= */
+
+.details-empty-state {
+    padding: 60px 20px;
+
+    text-align: center;
+
+    color: #777;
+}
+
+.details-empty-state i {
+    margin-bottom: 15px;
+
+    color: #c58b9f;
+    font-size: 40px;
+}
+
+.details-empty-state h3 {
+    margin: 0 0 8px;
+
+    color: #3a2d32;
+}
+
+.details-empty-state p {
+    margin: 0;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   TOAST
+   ========================================================= */
+
+.glow360-toast {
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    z-index: 9999;
+
+    min-width: 280px;
+    max-width: 380px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 15px 17px;
+
+    border-radius: 14px;
+
+    background: #33282d;
+    color: #fff;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+
+    opacity: 0;
+    transform: translateY(20px);
+
+    transition: 0.3s ease;
+}
+
+.glow360-toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.glow360-toast > i {
+    color: #e8afc1;
+}
+
+.glow360-toast span {
+    flex: 1;
+
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.glow360-toast button {
+    border: 0;
+    background: transparent;
+    color: #fff;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .beautician-profile-card {
+        grid-template-columns: 360px 1fr;
+        gap: 35px;
+        padding: 28px;
+    }
+
+    .profile-image {
+        height: 440px;
+    }
+
+    .profile-quick-info {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .specialization-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .beautician-details-breadcrumb {
+        padding: 14px 0;
+    }
+
+    .details-breadcrumb {
+        font-size: 12px;
+    }
+
+
+    .beautician-profile-card {
+        grid-template-columns: 1fr;
+        gap: 30px;
+
+        padding: 18px;
+
+        border-radius: 22px;
+    }
+
+    .profile-image {
+        height: 420px;
+        border-radius: 18px;
+    }
+
+    .profile-info {
+        padding: 0 5px 8px;
+    }
+
+    .profile-info h1 {
+        font-size: 36px;
+    }
+
+    .profile-specialty {
+        font-size: 16px;
+    }
+
+
+    .profile-quick-info {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-info-item {
+        padding: 5px 0;
+    }
+
+
+    .profile-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .profile-actions .btn,
+    .profile-back-btn {
+        width: 100%;
+    }
+
+
+    .specialization-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .specialization-card {
+        padding: 22px 14px;
+    }
+
+
+    .beautician-service-list {
+        grid-template-columns: 1fr;
+    }
+
+    .beautician-service-card {
+        padding: 18px;
+    }
+
+
+    .portfolio-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .portfolio-item {
+        height: 240px;
+        border-radius: 16px;
+    }
+
+    .portfolio-overlay {
+        opacity: 1;
+    }
+
+
+    .availability-card {
+        align-items: flex-start;
+        flex-direction: column;
+
+        padding: 25px;
+    }
+
+    .availability-card .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .profile-image {
+        height: 370px;
+    }
+
+    .profile-info h1 {
+        font-size: 30px;
+    }
+
+    .profile-rating {
+        font-size: 13px;
+    }
+
+    .specialization-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-item {
+        height: 300px;
+    }
+
+    .service-card-info {
+        gap: 10px;
+    }
+
+    .service-card-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .service-card-price {
+        font-size: 16px;
+    }
+
+    .availability-content h2 {
+        font-size: 22px;
+    }
+
+    .glow360-toast {
+        left: 15px;
+        right: 15px;
+        bottom: 15px;
+        min-width: 0;
+    }
+
+}

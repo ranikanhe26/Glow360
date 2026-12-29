@@ -1,0 +1,378 @@
+/* =========================================================
+   GLOW360 - RESPONSIVE DESIGN
+   Desktop | Tablet | Mobile
+   ========================================================= */
+
+
+/* =========================================================
+   LARGE DESKTOP
+   1200px+
+   ========================================================= */
+
+@media (min-width: 1200px) {
+
+    .container {
+        width: min(90%, var(--container-width));
+    }
+
+}
+
+
+/* =========================================================
+   DESKTOP / SMALL LAPTOP
+   1199px
+   ========================================================= */
+
+@media (max-width: 1199px) {
+
+    .section {
+        padding: 85px 0;
+    }
+
+    .grid-4 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   TABLET LANDSCAPE
+   1024px
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    /* Typography */
+
+    h1 {
+        font-size: clamp(2.5rem, 6vw, 4rem);
+    }
+
+    h2 {
+        font-size: clamp(2rem, 4.5vw, 2.8rem);
+    }
+
+
+    /* Sections */
+
+    .section {
+        padding: 75px 0;
+    }
+
+
+    /* Grid */
+
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* Buttons */
+
+    .btn {
+        padding: 12px 24px;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET PORTRAIT
+   768px
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    /* =========================
+       GLOBAL
+       ========================= */
+
+    body {
+        font-size: 15px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+
+    /* =========================
+       SECTIONS
+       ========================= */
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .section-title {
+        margin-bottom: 40px;
+    }
+
+    .section-title .subtitle {
+        font-size: 0.75rem;
+        letter-spacing: 2px;
+    }
+
+
+    /* =========================
+       GRID
+       ========================= */
+
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* =========================
+       FLEX
+       ========================= */
+
+    .flex-between {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+
+    /* =========================
+       CARDS
+       ========================= */
+
+    .card {
+        border-radius: var(--radius-md);
+    }
+
+
+    /* =========================
+       IMAGES
+       ========================= */
+
+    .image-wrapper {
+        border-radius: var(--radius-md);
+    }
+
+
+    /* =========================
+       FORMS
+       ========================= */
+
+    .form-control {
+        padding: 12px 14px;
+    }
+
+
+    /* =========================
+       BUTTONS
+       ========================= */
+
+    .btn {
+        padding: 11px 22px;
+        font-size: 0.9rem;
+    }
+
+}
+
+
+/* =========================================================
+   LARGE MOBILE
+   600px
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    /* =========================
+       TYPOGRAPHY
+       ========================= */
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 1.3rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+
+
+    /* =========================
+       SECTION
+       ========================= */
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .section-title {
+        margin-bottom: 32px;
+    }
+
+
+    /* =========================
+       GRID
+       ========================= */
+
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* =========================
+       FLEX
+       ========================= */
+
+    .flex-between {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+
+    /* =========================
+       BUTTONS
+       ========================= */
+
+    .btn {
+        padding: 11px 20px;
+    }
+
+    .btn-full-mobile {
+        width: 100%;
+    }
+
+
+    /* =========================
+       PRICE
+       ========================= */
+
+    .price {
+        font-size: 1.15rem;
+    }
+
+
+    /* =========================
+       SCROLL TOP
+       ========================= */
+
+    .scroll-top {
+        width: 40px;
+        height: 40px;
+
+        right: 15px;
+        bottom: 15px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   480px
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    /* =========================
+       CONTAINER
+       ========================= */
+
+    .container {
+        width: 90%;
+    }
+
+
+    /* =========================
+       TYPOGRAPHY
+       ========================= */
+
+    h1 {
+        font-size: 2.15rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+
+    /* =========================
+       SECTION
+       ========================= */
+
+    .section {
+        padding: 48px 0;
+    }
+
+
+    /* =========================
+       BUTTONS
+       ========================= */
+
+    .btn {
+        width: 100%;
+    }
+
+
+    /* =========================
+       FORM
+       ========================= */
+
+    .form-group {
+        margin-bottom: 16px;
+    }
+
+
+    /* =========================
+       BADGES
+       ========================= */
+
+    .badge {
+        font-size: 0.7rem;
+    }
+
+}
+
+
+/* =========================================================
+   EXTRA SMALL DEVICES
+   360px
+   ========================================================= */
+
+@media (max-width: 360px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 1.9rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .section {
+        padding: 42px 0;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+}
